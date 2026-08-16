@@ -1,0 +1,13 @@
+tqdm
+langchain==0.0.352
+langchain-community==0.0.20
+openai==0.28.1
+javascript
+setuptools
+chardet
+chromadb==0.4.24
+tiktoken
+requests
+gymnasium
+psutil
+minecraft_launcher_lib

@@ -1,0 +1,14 @@
+include README.md
+include LICENSE
+include FAQ.md
+include requirements.txt
+
+graft wanderer/prompts
+graft wanderer/control_primitives
+graft wanderer/control_primitives_context
+graft wanderer/env/mineflayer
+prune wanderer/env/mineflayer/node_modules
+prune wanderer/env/mineflayer/mineflayer-collectblock/node_modules
+
+recursive-include wanderer *.txt *.js *.json *.ts
+global-exclude *.py[cod] __pycache__ *~
